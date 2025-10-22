@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Draggable Menu</title>
+  <link rel="stylesheet" href="font-awesome/css/font-awesome.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="search-bar">
+           <input type="search" id="search">
+      <button class="search">search</button>
+    </div>
+
+    <div class="menu">
+   
+      <i class="fa fa-angle-right" id="left"></i>
+         <i class="fa fa-angle-left" id="right"></i>
+      <ul class="menu-list">
+        <li class="menu-link active" data-name="home">Home</li>
+        <li class="menu-link" data-name="about">About</li>
+        <li class="menu-link" data-name="menu">Menu</li>
+        <li class="menu-link" data-name="contact">Contact</li>
+        <li class="menu-link" data-name="testimonials">Testimonials</li>
+        <li class="menu-link" data-name="resume">Resume</li>
+        <li class="menu-link" data-name="gallery">Gallery</li>
+        <li class="menu-link" data-name="contact1">Contact1</li>
+      </ul>
+    </div>
+
+
+    <div class="gallery-image">
+      <div class="card-img" data-name = 'about'>
+        <img src="1.jpg" >
+        <h1>1</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+        <button>see more</button>
+      </div>
+
+      <div class="card-img"  data-name = 'menu'>
+       <img src="2.jpg">
+       <h1>2</h1>
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+          <button>see more</button>
+      </div>
+
+      <div class="card-img"  data-name="contact">
+         <img src="3.jpg">
+         <h1>3</h1>
+           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+           <button>see more</button>
+      </div>
+
+      <div class="card-img"  data-name="about">
+          <img src="4.jpg">
+          <h1>4</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+           <button>see more</button>
+      </div>
+
+      <div class="card-img" data-name = 'resume'> 
+          <img src="5.jpg">
+          <h1>2</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+            <button>see more</button>
+      </div>
+
+      <div class="card-img"  data-name = 'gallery'>
+        <img src="6.jpg">
+        <h1>3</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+          <button>see more</button>
+      </div>
+
+      <div class="card-img"  data-name = 'contact'>
+        <img src="7.jpg">
+        <h1>1</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+          <button>see more</button>
+      </div>
+
+      <div class="card-img"  data-name = 'testimonials'>
+        <img src="8.jpg">
+        <h1>4</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+          <button>see more</button>
+      </div>
+
+      <div class="card-img"  data-name="contact1">
+          <img src="9.jpg">
+          <h1>2</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+            <button>see more</button>
+      </div>
+
+      <div class="card-img" data-name="about">
+        <img src="10.jpg">
+        <h1>4</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+          <button>see more</button>
+      </div>
+
+      <div class="card-img" data-name = 'menu'>
+         <img src="city-1.jpeg" >
+         <h1>5</h1>
+           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+           <button>see more</button>
+      </div>
+
+      <div class="card-img"  data-name="resume">
+          <img src="city-2.jpeg">
+          <h1>3</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+            <button>see more</button>
+      </div>
+
+      <div class="card-img"  data-name="contact">
+          <img src="city-3.jpeg">
+          <h1>5</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+            <button>see more</button>
+      </div>
+
+      <div class="card-img"  data-name="about">
+        <img src="city-4.jpeg">
+        <h1>1</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi praesentium magni qui placeat error! Veniam, nobis! Nesciunt amet eveniet magni odio sunt aut ab sapiente dolore? Eligendi tenetur nihil iste.</p>
+          <button>see more</button>
+      </div>
+    </div>
+
+  
+
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
